@@ -18,6 +18,11 @@ This repo has four parts:
 - **Training on noisy links buys robustness at a cost at home.** An agent trained with some capacity changes (half as frequent) and cross traffic recovers to 90.1% on that condition. But on ordinary links it keeps a 12× longer queue than the first agent (26.7% of base RTT vs 2.2%).
 - **BBR loses under heavier random loss.** At 5–10% random loss, beyond the training range, BBR keeps 90.6% utilisation. Both PPO agents fall to about 79% on average, and on a tenth of links to under 47%.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="The learned controller wins at home and slips on links it never saw. training range 99.9% PPO (learned), 95.3% BBR, 24.4% Cubic; capacity changes 72.5% PPO (learned), 88.2% BBR, 28.5% Cubic">
+</picture>
+
 ## Method
 
 **Link** ([`src/link.py`](src/link.py)). One bottleneck, simulated as a fluid queue one monitor interval (MI, one RTT) at a time, for hundreds of links at once.
