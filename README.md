@@ -1,5 +1,7 @@
 # Learnt congestion control vs Cubic and BBR, in and out of its training range
 
+[![tests](https://github.com/solomonriaz/rl-congestion-control/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/rl-congestion-control/actions/workflows/tests.yml)
+
 [Aurora](https://proceedings.mlr.press/v97/jay19a.html) (Jay et al., ICML 2019) trained a congestion controller with deep RL and reported beating TCP on links like those it was trained on. The question for anyone who would ship one: what happens on links it was *not* trained on?
 
 This repo has four parts:
